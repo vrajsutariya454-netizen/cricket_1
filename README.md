@@ -99,7 +99,7 @@ Ensure you have the following installed on your machine:
     ```
 3.  Install dependencies:
     ```bash
-    pip install fastapi uvicorn sqlalchemy alembic pandas numpy psycopg2-binary
+    pip install -r requirements.txt
     ```
 4.  Configure your environment variables in `backend/.env`:
     ```env
