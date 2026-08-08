@@ -1,0 +1,3 @@
+match_id,season,start_date,venue,innings,ball,actual_delivery,batting_team,bowling_team,striker,non_striker,bowler,runs_off_bat,extras,wides,noballs,byes,legbyes,wicket_type,player_dismissed
+1,2023,2023-04-01,Wankhede Stadium,1,0.1,0.1,Mumbai Indians,Chennai Super Kings,Rohit Sharma,Ishan Kishan,Deepak Chahar,4,0,0,0,0,0,,
+1,2023,2023-04-01,Wankhede Stadium,1,0.2,0.2,Mumbai Indians,Chennai Super Kings,Rohit Sharma,Ishan Kishan,Deepak Chahar,0,0,0,0,0,0,,
